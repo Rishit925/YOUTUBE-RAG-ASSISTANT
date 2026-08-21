@@ -4,7 +4,7 @@ A simple Generative AI application that lets users ask questions about YouTube v
 
 ## 🚀 Live Demo
 
-[Try the YouTube RAG Assistant](https://youtube-rag-assistant-ajwkhnzthvs85z7q39sz9a.streamlit.app/)
+[**Try the YouTube RAG Assistant →**](https://youtube-rag-assistant-ajwkhnzthvs85z7q39sz9a.streamlit.app/)
 
 ## 📌 Features
 
@@ -21,21 +21,21 @@ A simple Generative AI application that lets users ask questions about YouTube v
 
 ## 🔄 How It Works
 
-YouTube URL
-↓
-Transcript Extraction
-↓
-Text Splitting
-↓
-Hugging Face Embeddings
-↓
-FAISS Vector Store
-↓
-Relevant Chunk Retrieval
-↓
-Google Gemini
-↓
-Final Answer
+    YouTube URL
+         ↓
+    Transcript Extraction
+         ↓
+    Text Splitting
+         ↓
+    Hugging Face Embeddings
+         ↓
+    FAISS Vector Store
+         ↓
+    Relevant Chunk Retrieval
+         ↓
+    Google Gemini
+         ↓
+    Final Answer
 
 ## 🛠️ Tech Stack
 
@@ -49,52 +49,51 @@ Final Answer
 
 ## 📂 Project Structure
 
-YOUTUBE_PROJECT/
-│
-├── app.py
-├── requirements.txt
-├── .gitignore
-│
-└── src/
-    ├── rag_pipeline.py
-    ├── transcript.py
-    ├── text_splitter.py
-    ├── vectorstore.py
-    ├── retrieval.py
-    ├── gemini.py
-    └── rag.py
+    YOUTUBE_PROJECT/
+    │
+    ├── app.py
+    ├── requirements.txt
+    ├── .gitignore
+    │
+    └── src/
+        ├── rag_pipeline.py
+        ├── transcript.py
+        ├── text_splitter.py
+        ├── vectorstore.py
+        ├── retrieval.py
+        ├── gemini.py
+        └── rag.py
 
 ## ⚙️ How to Run Locally
 
 ### 1. Clone the Repository
 
-git clone https://github.com/Rishit925/YOUTUBE-RAG-ASSISTANT.git
-
-cd YOUTUBE-RAG-ASSISTANT
+    git clone https://github.com/Rishit925/YOUTUBE-RAG-ASSISTANT.git
+    cd YOUTUBE-RAG-ASSISTANT
 
 ### 2. Create and Activate a Virtual Environment
 
-python -m venv venv
+    python -m venv venv
 
-Windows:
+**Windows:**
 
-venv\Scripts\activate
+    venv\Scripts\activate
 
 ### 3. Install Dependencies
 
-pip install -r requirements.txt
+    pip install -r requirements.txt
 
 ### 4. Add Your Gemini API Key
 
 Create a `.env` file in the project root:
 
-GOOGLE_API_KEY=your_gemini_api_key
+    GOOGLE_API_KEY=your_gemini_api_key
 
-Never upload your `.env` file or API key to GitHub.
+> **Important:** Never upload your `.env` file or API key to GitHub.
 
 ### 5. Run the Application
 
-streamlit run app.py
+    streamlit run app.py
 
 ## 💡 Example Usage
 
@@ -131,8 +130,8 @@ This project helped me understand the basic workflow of a Retrieval-Augmented Ge
 - Improve UI and user experience
 - Add transcript download options
 
-
+## 👨‍💻 Author
 
 **Rishit Mahindru**
 
-GitHub: https://github.com/Rishit925
+GitHub: [Rishit925](https://github.com/Rishit925)
